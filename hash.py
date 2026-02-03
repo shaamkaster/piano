@@ -1,0 +1,6 @@
+print(hash("hello world"))
+print(hash(234))
+print(hash((1, 2, 3)))
+print(hash(tuple([1, 2, 3])))  
+print(hash(frozenset([1, 2, 3])))
+print(hash(int[2]))
